@@ -1,3 +1,9 @@
+> **Archived / Перенесено в ShipSense:** This standalone skill repository has been superseded by **[ShipSense](https://github.com/Avalon-27reg/shipsense)** (`npx --yes skills add Avalon-27reg/shipsense` / `npx shipsense init`), which includes the latest multi-model audited version of this skill in English and Russian.
+>
+> Этот отдельный репозиторий скилла вошёл в состав флагманского тулкита **[ShipSense](https://github.com/Avalon-27reg/shipsense)** (`npx --yes skills add Avalon-27reg/shipsense` / `npx shipsense init`), где поддерживается актуальная двуязычная (`EN + RU`) версия.
+
+---
+
 # plan-execute
 
 Скилл для **Claude Code** (`~/.claude/skills`). Берёт **готовый** технический план (файл с фазами) и **доводит его до реализации**: фаза за фазой руками субагентов, с двойной проверкой каждой фазы, финальным аудитом всего проекта, локальным прогоном, контролируемым деплоем и переносом плана в архив.
